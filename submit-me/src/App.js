@@ -26,7 +26,7 @@ function App() {
   }, []);
 
   useEffect(() => {
-    if(form.firstName == '' || form.lastName == '' || form.age == '' || form.phone == '' || form.email == '' || form.password == '' || form.confirmPassword == ''){
+    if(form.firstName === '' || form.lastName === '' || form.age === '' || form.phone === '' || form.email === '' || form.password === '' || form.confirmPassword === ''){
       setFilling(true)
     }else{
       setFilling(false)
@@ -81,7 +81,7 @@ function App() {
       root.style.setProperty('--buttons_top', top +'px')        
       root.style.setProperty('--buttons_right', right +'px') 
       setCorrection(true)
-    }else if(form.age.length != 2){
+    }else if(form.age.length !== 2){
       const top = ageRef.current.getBoundingClientRect().top
       const right = -20
       
@@ -95,7 +95,7 @@ function App() {
       root.style.setProperty('--buttons_top', top +'px')        
       root.style.setProperty('--buttons_right', right +'px') 
       setCorrection(true)
-    }else if(form.confirmPassword.length < 6 || form.confirmPassword.length > 20 || form.confirmPassword != form.password){
+    }else if(form.confirmPassword.length < 6 || form.confirmPassword.length > 20 || form.confirmPassword !== form.password){
       const top = passwordRef.current.getBoundingClientRect().top
       const right = -20
       
@@ -126,7 +126,7 @@ function App() {
             </form>
         </div>
         <div className='w-1/2 h-full'>
-            <img src={developer} />
+            <img src={developer} alt="" />
         </div>
     </div>
   );
