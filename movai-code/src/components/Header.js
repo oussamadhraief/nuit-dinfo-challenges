@@ -7,7 +7,7 @@ export default function Header() {
     <header className='w-[100vw] h-[100vh] flex flex-col justify-center items-center relative'>
         <Navbar />
         <div className='bg-red-50/10 -rotate-90 z-50'>
-          <img src={sida} />
+          <img src={sida} alt="" />
         </div>
         <h1 className='text-[120px] text-red-400 z-50 shakingText'>USE PROTECTION</h1>
         <div className='flex w-1/2 justify-between items-stretch group'>

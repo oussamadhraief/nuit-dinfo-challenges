@@ -14,8 +14,8 @@ export default function Navbar() {
             <h1 className='text-blue-600 text-3xl'>FIGHTERS</h1>
         </div>
         <div className='flex w-1/2 items-center text-white'>
-            <a href='https://www.google.com' className='mr-[5%] text-purple-700' target="_blank">INFORMATION</a>
-            <p href='' className='mr-[10%] text-3xl'>Login</p>
+            <a href='https://www.google.com' className='mr-[5%] text-purple-700' target="_blank" rel="noopener noreferrer">INFORMATION</a>
+            <p className='mr-[10%] text-3xl'>Login</p>
             <a href='#iframe' className='mr-[25%] text-xs'>Home</a>
             <button onClick={e => setOpen(true)} className='text-yellow-500'>logout</button>
         </div>
